@@ -12,7 +12,7 @@ Reverse engineer, Go enthusiast, and full-stack developer from San Diego. I take
 - **IBM mainframe:** system administration on z/OS, MVS, z/VSE, and VSE/ESA, and 3270 and CICS application development
 - **Embedded firmware:** microcontroller code for PIC and other small chips
 
-#### 🏢 Organizations
+#### 🏢 Organizations and Projects
 
 <table>
   <tr>
@@ -21,8 +21,13 @@ Reverse engineer, Go enthusiast, and full-stack developer from San Diego. I take
     <td align="center"><a href="https://github.com/D-Modem"><img src="https://github.com/D-Modem.png?size=112" width="56" alt="D-Modem"><br><sub><b>D-Modem</b></sub></a></td>
     <td align="center"><a href="https://github.com/deckcast"><img src="https://github.com/deckcast.png?size=112" width="56" alt="DeckCast"><br><sub><b>DeckCast</b></sub></a></td>
     <td align="center"><a href="https://github.com/warp11-net"><img src="https://github.com/warp11-net.png?size=112" width="56" alt="Warp11"><br><sub><b>Warp11</b></sub></a></td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://github.com/AestheticTV"><img src="https://github.com/AestheticTV.png?size=112" width="56" alt="Aesthetic TV"><br><sub><b>Aesthetic TV</b></sub></a></td>
     <td align="center"><a href="https://github.com/StarsiegePlayers"><img src="https://github.com/StarsiegePlayers.png?size=112" width="56" alt="Starsiege Players"><br><sub><b>Starsiege Players</b></sub></a></td>
+    <td align="center"><a href="https://github.com/AVSuite-go"><img src="https://github.com/AVSuite-go.png?size=112" width="56" alt="AVSuite-Go"><br><sub><b>AVSuite-Go</b></sub></a></td>
+    <td align="center"><a href="https://github.com/SolidVNC"><img src="https://github.com/SolidVNC.png?size=112" width="56" alt="SolidVNC"><br><sub><b>SolidVNC</b></sub></a></td>
+    <td></td>
   </tr>
 </table>
 
