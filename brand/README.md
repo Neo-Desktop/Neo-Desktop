@@ -4,7 +4,7 @@ These are the Neo-Desktop logo and the tag for the projects that Neo-Desktop mai
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="neo-desktop-logo-dark.svg">
-  <img alt="Neo-Desktop. Still runs." src="neo-desktop-logo-light.svg" width="452">
+  <img alt="Neo-Desktop. Support never ended." src="neo-desktop-logo-light.svg" width="452">
 </picture>
 
 | Use | File |
