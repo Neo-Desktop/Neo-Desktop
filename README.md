@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neo-Desktop/Neo-Desktop/main/brand/neo-desktop-logo-dark.svg">
+  <img alt="Neo-Desktop. Support never ended." src="https://raw.githubusercontent.com/Neo-Desktop/Neo-Desktop/main/brand/neo-desktop-logo-light.svg" width="400">
+</picture>
+
 ### Hi, I'm Neo 👋
 
 Reverse engineer, Go enthusiast, and full-stack developer from San Diego. I take old software and hardware apart to learn how they work. I write firmware for small devices and keep legacy code running.
