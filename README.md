@@ -9,7 +9,7 @@ Reverse engineer, Go enthusiast, and full-stack developer from San Diego. I take
 - **Software modems:** an open V.92 softmodem that connects to real modems with [D-Modem](https://github.com/D-Modem), plus a BBS, terminal apps, and retro TLS for Go
 - **Broadcast tools:** open-source radio automation, DJ, and TV playout software with [DeckCast](https://github.com/deckcast), and a CasparCG director in Go with [Aesthetic TV](https://github.com/AestheticTV)
 - **Game communities:** the website, API, and `starsiege://` launcher for [Starsiege Players](https://github.com/StarsiegePlayers)
-- **IBM mainframe:** system administration on z/OS, MVS, z/VSE, and VSE/ESA, and 3270 and CICS application development
+- **IBM mainframe:** system administration on z/OS, MVS, z/VSE, and VSE/ESA, and 3270 and CICS application development, plus an open-source terminal emulator for 3270, 5250, and VT hosts with [OpenPCOMM](https://github.com/OpenPCOMM)
 - **Embedded firmware:** microcontroller code for PIC and other small chips
 
 #### 🏢 Organizations and Projects
@@ -27,7 +27,7 @@ Reverse engineer, Go enthusiast, and full-stack developer from San Diego. I take
     <td align="center"><a href="https://github.com/StarsiegePlayers"><img src="https://github.com/StarsiegePlayers.png?size=112" width="56" alt="Starsiege Players"><br><sub><b>Starsiege Players</b></sub></a></td>
     <td align="center"><a href="https://github.com/AVSuite-go"><img src="https://github.com/AVSuite-go.png?size=112" width="56" alt="AVSuite-Go"><br><sub><b>AVSuite-Go</b></sub></a></td>
     <td align="center"><a href="https://github.com/SolidVNC"><img src="https://github.com/SolidVNC.png?size=112" width="56" alt="SolidVNC"><br><sub><b>SolidVNC</b></sub></a></td>
-    <td></td>
+    <td align="center"><a href="https://github.com/OpenPCOMM"><img src="https://github.com/OpenPCOMM.png?size=112" width="56" alt="OpenPCOMM"><br><sub><b>OpenPCOMM</b></sub></a></td>
   </tr>
 </table>
 
